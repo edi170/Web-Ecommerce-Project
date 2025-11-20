@@ -159,7 +159,10 @@ body {
     padding-bottom:15px ;
 }
 
-/* hero section styles */
+/* Sektori HERO */
+
+
+
 #hero h1 {
         color: #088178;
 }
@@ -167,11 +170,11 @@ body {
 #hero button {
     width: 180px;
     padding: 10px 0;
-    background-color: #1a1a1a;   /* dark button */
-    color: #088178;              /* text color you requested */
+    background-color: #088178;   
+    color: white;           
     border: 0;
     border-radius: 999px;
-    padding: 14px 0px 14px 0px;        /* pill shape */
+    padding: 14px 0px 14px 0px;     
     background-repeat: no-repeat ;
     font-size: 16px;
     font-weight: 600;
@@ -1016,6 +1019,72 @@ footer .copyright {
     font-size: 13px;
     padding: 18px 0;
 }
+
+#cart table tbody tr td {
+   padding-top: 15px;
+}
+
+
+#cart table tbody td {
+    font-size: 16px;
+}
+
+
+#cart-add{
+    display: flex;
+    flex-wrap:wrap ;
+    justify-content: space-between;
+}
+
+#coupon{
+    width: 50%;
+    margin-bottom: 30px;
+}
+
+#coupon h3,
+#subtotal h3{
+    padding-bottom: 15px;
+}
+
+#coupon input{
+    padding: 10px 20px;
+    outline: none;
+    width: 60%;
+    margin-right: 10px;
+    border: 1px solid #e2e9e1;
+}
+
+#coupon button,
+#subtotal button{
+    background-color: #088178;
+    color: white;
+    padding: 12px 20px;
+}
+
+#subtotal   {
+    width: 50%;
+    margin-bottom: 30px;
+    border: 1px solid #e2e9e1;
+    padding: 30px;
+}
+
+#subtotal table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#subtotal table td{
+    width: 50%;
+    border: 1px solid #e2e9e1;
+    padding: 10px;
+    font-size: 13px;
+}
+
+
+
+
+
 
 
 
