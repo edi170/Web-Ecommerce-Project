@@ -63,13 +63,14 @@
     </section>
 
     <section id="form-details">
-        <form action="">
+        <form id="contactForm" action="">
             <span>Lër një mesazh</span>
-            <input type="text" placeholder="Emri yt">
-            <input type="text" placeholder="Email">
-            <input type="text" placeholder="Subjekti">
-            <textarea name="" class="textholder" id="" placeholder="Mesazhi yt"></textarea>
-            <button class="normal">Dërgo</button>
+            <input type="text" id="name" name="name" placeholder="Emri yt" required>
+            <input type="email" id="email" name="email" placeholder="Email" required>
+            <input type="text" id="subject" name="subject" placeholder="Subjekti">
+            <textarea name="message" class="textholder" id="message" placeholder="Mesazhi yt" required></textarea>
+            <button type="submit" class="normal">Dërgo</button>
+            <p id="status" style="margin-top:10px;"></p>
         </form>
 
         <div class="people">
@@ -143,6 +144,8 @@
 
 
     <script src="script.js"></script>
+    <script type="text/javascript" src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+    <script src="contact.js"></script>
 </body>
 
 </html>
